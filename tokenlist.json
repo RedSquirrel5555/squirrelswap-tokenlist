@@ -275,7 +275,7 @@
       "chainId": 369,
       "name": "Icosa from Ethereum",
       "address": "0xb4d363D5dF85f0fBc746c236Fd410d82BF856f78",
-      "symbol": "ICSA",
+      "symbol": "eICSA",
       "decimals": 9,
       "logoURI": "https://api.squirrelswap.pro/token-logos/0xb4d363D5dF85f0fBc746c236Fd410d82BF856f78.png"
     },
@@ -419,7 +419,7 @@
       "chainId": 369,
       "name": "9INCH from Ethereum",
       "address": "0xeD22494279e0F3F1Ab491F823c6eC4055afeB21F",
-      "symbol": "9INCH",
+      "symbol": "e9INCH",
       "decimals": 18,
       "logoURI": "https://api.squirrelswap.pro/token-logos/0xeD22494279e0F3F1Ab491F823c6eC4055afeB21F.png"
     },
@@ -483,7 +483,7 @@
       "chainId": 369,
       "name": "PoorPleb from Ethereum",
       "address": "0x75DB6c0115bAE972979bAcCce94E3B8a21A48C4E",
-      "symbol": "PP",
+      "symbol": "ePP",
       "decimals": 18,
       "logoURI": "https://api.squirrelswap.pro/token-logos/0x75DB6c0115bAE972979bAcCce94E3B8a21A48C4E.png"
     },
