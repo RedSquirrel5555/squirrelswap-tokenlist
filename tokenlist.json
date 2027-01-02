@@ -4154,266 +4154,304 @@
       "name": "HEX Time Token 2610",
       "address": "0x1eC02EA6ee4D5F81376DAf495414EB649AFBa65a",
       "symbol": "HTT-2610",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x1eC02EA6ee4D5F81376DAf495414EB649AFBa65a.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 2640",
       "address": "0x989Cdf3089Ec5Ab569606b6fD30ed3f26Cd59E9F",
       "symbol": "HTT-2640",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x989Cdf3089Ec5Ab569606b6fD30ed3f26Cd59E9F.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 2670",
       "address": "0x763A346026BFDCADfd8329E36cdEcf57de7f7559",
       "symbol": "HTT-2670",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x763A346026BFDCADfd8329E36cdEcf57de7f7559.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 2700",
       "address": "0x584c8269b28B9f78f18c7FD6E6cD23b61d178C35",
       "symbol": "HTT-2700",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x584c8269b28B9f78f18c7FD6E6cD23b61d178C35.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 2730",
       "address": "0xBE78Fe183E89341a16463D09A91B2817020Ca0F3",
       "symbol": "HTT-2730",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0xBE78Fe183E89341a16463D09A91B2817020Ca0F3.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 2760",
       "address": "0x54ACBcEF325eDbA0beD9C1b251F623b40b18373E",
       "symbol": "HTT-2760",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x54ACBcEF325eDbA0beD9C1b251F623b40b18373E.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 2790",
       "address": "0x3Af0766E51C58c2E9B9c0A35c2867B26E4365225",
       "symbol": "HTT-2790",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x3Af0766E51C58c2E9B9c0A35c2867B26E4365225.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 2820",
       "address": "0x6114A7AfA67357fEdfcbdC3714D2984faC25ED5A",
       "symbol": "HTT-2820",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x6114A7AfA67357fEdfcbdC3714D2984faC25ED5A.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 2850",
       "address": "0x8Ed09919bd2d26ED2D50A763B85ba6c934c5E2Cf",
       "symbol": "HTT-2850",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x8Ed09919bd2d26ED2D50A763B85ba6c934c5E2Cf.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 2880",
       "address": "0x27Ad7E7846C8C7bA367Ea95041E1c585120A5147",
       "symbol": "HTT-2880",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x27Ad7E7846C8C7bA367Ea95041E1c585120A5147.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 2910",
       "address": "0xD2b7F8769C5926EA90Aa04D579316A2A7611F8a8",
       "symbol": "HTT-2910",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0xD2b7F8769C5926EA90Aa04D579316A2A7611F8a8.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 2940",
       "address": "0x431A2c55D3C3dD8915435d0459B91047cEa076Dc",
       "symbol": "HTT-2940",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x431A2c55D3C3dD8915435d0459B91047cEa076Dc.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 2970",
       "address": "0x7709E983466b4D15b94364d70919E5192405C8AD",
       "symbol": "HTT-2970",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x7709E983466b4D15b94364d70919E5192405C8AD.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 3030",
       "address": "0x94AdFa894F10E658aB60A4038FdeAb5FA0DAE3F7",
       "symbol": "HTT-3030",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x94AdFa894F10E658aB60A4038FdeAb5FA0DAE3F7.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 3060",
       "address": "0x00c7d7be312437a0e63606C9c61A8454366951d1",
       "symbol": "HTT-3060",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x00c7d7be312437a0e63606C9c61A8454366951d1.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 3090",
       "address": "0xEe2D1Ffa33DE37f6c1baA586C3bc18b670313594",
       "symbol": "HTT-3090",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0xEe2D1Ffa33DE37f6c1baA586C3bc18b670313594.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 3120",
       "address": "0x7d362D7Af85A8d65DD5Eb5B53fD631178df55716",
       "symbol": "HTT-3120",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x7d362D7Af85A8d65DD5Eb5B53fD631178df55716.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 3150",
       "address": "0x21946EA4FaDD48c1b0F03C258119b9ccCCB4dC60",
       "symbol": "HTT-3150",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x21946EA4FaDD48c1b0F03C258119b9ccCCB4dC60.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 3180",
       "address": "0x5ebE09B869C77aB959a225398E81186424C104dB",
       "symbol": "HTT-3180",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x5ebE09B869C77aB959a225398E81186424C104dB.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 3210",
       "address": "0x37CA882325D4931842720238ADd57C4223601bdc",
       "symbol": "HTT-3210",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x37CA882325D4931842720238ADd57C4223601bdc.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 3240",
       "address": "0xa5f647B3453a1393cB2c3e16c3c48C216D37ea6b",
       "symbol": "HTT-3240",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0xa5f647B3453a1393cB2c3e16c3c48C216D37ea6b.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 3270",
       "address": "0x2fcf58b723340982729626b40e7A99fDa8C92A2D",
       "symbol": "HTT-3270",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x2fcf58b723340982729626b40e7A99fDa8C92A2D.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 3300",
       "address": "0xf76BB318FadA1D0021C25264F75A1B5EaFAC5769",
       "symbol": "HTT-3300",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0xf76BB318FadA1D0021C25264F75A1B5EaFAC5769.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 3330",
       "address": "0x5e1dbA7c09b9f10AEb4daE1557a8966fad68ae84",
       "symbol": "HTT-3330",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x5e1dbA7c09b9f10AEb4daE1557a8966fad68ae84.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 3333",
       "address": "0xA07e56a5894198a121b2FD952672d4a595daE85c",
       "symbol": "HTT-3333",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0xA07e56a5894198a121b2FD952672d4a595daE85c.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 3360",
       "address": "0xa46843E2789100d7E73b3e70930820f3d0231714",
       "symbol": "HTT-3360",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0xa46843E2789100d7E73b3e70930820f3d0231714.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 3390",
       "address": "0xF2d99136295AD1853295C317848C590c89c32624",
       "symbol": "HTT-3390",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0xF2d99136295AD1853295C317848C590c89c32624.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 3400",
       "address": "0xde8BFc3985caB1B64dFD1e1608d3367A38F6CC98",
       "symbol": "HTT-3400",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0xde8BFc3985caB1B64dFD1e1608d3367A38F6CC98.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 3420",
       "address": "0x1229b4Af490cDdA786Ce01Bc2F54EB7956Dc4C72",
       "symbol": "HTT-3420",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x1229b4Af490cDdA786Ce01Bc2F54EB7956Dc4C72.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 3450",
       "address": "0x90AB80Fa2a6fC692A31BDF0abBA1edC418b5f1B4",
       "symbol": "HTT-3450",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x90AB80Fa2a6fC692A31BDF0abBA1edC418b5f1B4.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 3480",
       "address": "0x0544df14F9C0868b17d3256911a5bB763c32BFc0",
       "symbol": "HTT-3480",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x0544df14F9C0868b17d3256911a5bB763c32BFc0.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 3500",
       "address": "0xB8dF66a159d335A8a5b20717d5837D62f0129Daf",
       "symbol": "HTT-3500",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0xB8dF66a159d335A8a5b20717d5837D62f0129Daf.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 3510",
       "address": "0x919e957750cC3fF3273fb9316A109dF152aAf43A",
       "symbol": "HTT-3510",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x919e957750cC3fF3273fb9316A109dF152aAf43A.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 3540",
       "address": "0x90e84Ca6B45175F11b069B9906A2c0F7912Cd68F",
       "symbol": "HTT-3540",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x90e84Ca6B45175F11b069B9906A2c0F7912Cd68F.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 3570",
       "address": "0x548aCc5119EF2B19622185c0edd35Dc2BC3f5D6d",
       "symbol": "HTT-3570",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x548aCc5119EF2B19622185c0edd35Dc2BC3f5D6d.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 3600",
       "address": "0x074CE977a18318B35c1d857EC2825Cf15047604C",
       "symbol": "HTT-3600",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x074CE977a18318B35c1d857EC2825Cf15047604C.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 3630",
       "address": "0xFe804f8b830D0fAD38F20d5a04eAf8087a0A225B",
       "symbol": "HTT-3630",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0xFe804f8b830D0fAD38F20d5a04eAf8087a0A225B.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 3660",
       "address": "0xDFc7193b03F701232B90d79B23ba72Df9937f173",
       "symbol": "HTT-3660",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0xDFc7193b03F701232B90d79B23ba72Df9937f173.png"
     },
     {
       "chainId": 369,
@@ -4428,7 +4466,8 @@
       "name": "HEX Time Token 4444",
       "address": "0x2EDAc5f3916ad66099d00B3d8bb99C4B27aa2fe6",
       "symbol": "HTT-4444",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x2EDAc5f3916ad66099d00B3d8bb99C4B27aa2fe6.png"
     },
     {
       "chainId": 369,
@@ -4451,56 +4490,64 @@
       "name": "HEX Time Token 7710",
       "address": "0x55F3de3Fcf6EBe6aA3dF3CD1B69d2bf6c8790618",
       "symbol": "HTT-7710",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x55F3de3Fcf6EBe6aA3dF3CD1B69d2bf6c8790618.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 7740",
       "address": "0x8E1755658416d6435F90286C1F043a0019d3f0A8",
       "symbol": "HTT-7740",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x8E1755658416d6435F90286C1F043a0019d3f0A8.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 7770",
       "address": "0x215d4c511d747e8c8684E7999F9804bfDdbBDbD4",
       "symbol": "HTT-7770",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x215d4c511d747e8c8684E7999F9804bfDdbBDbD4.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 7777",
       "address": "0x6e29f6eA16E5010c2cb10D3f59921959096EBa89",
       "symbol": "HTT-7777",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x6e29f6eA16E5010c2cb10D3f59921959096EBa89.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 7800",
       "address": "0xD8952979838b4f7E5433260b48B3CBCA19483012",
       "symbol": "HTT-7800",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0xD8952979838b4f7E5433260b48B3CBCA19483012.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 7830",
       "address": "0x18B680C6634Ddb59E24C490Ff93D89c0eEc841A4",
       "symbol": "HTT-7830",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x18B680C6634Ddb59E24C490Ff93D89c0eEc841A4.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 7860",
       "address": "0x41fC406B45F3711F2EB9F68CB62676016bb73691",
       "symbol": "HTT-7860",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x41fC406B45F3711F2EB9F68CB62676016bb73691.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 7890",
       "address": "0x5Dd13548c4D5475bB8c2cBa838377a55F6364039",
       "symbol": "HTT-7890",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x5Dd13548c4D5475bB8c2cBa838377a55F6364039.png"
     },
     {
       "chainId": 369,
@@ -4515,21 +4562,24 @@
       "name": "HEX Time Token 7920",
       "address": "0xccB9935655cd33390673605Dea88645B78DB5A1f",
       "symbol": "HTT-7920",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0xccB9935655cd33390673605Dea88645B78DB5A1f.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 7950",
       "address": "0xF4480e7d084AD47A68686F99Fb69e3aCa38d1b5C",
       "symbol": "HTT-7950",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0xF4480e7d084AD47A68686F99Fb69e3aCa38d1b5C.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 7980",
       "address": "0x365Dc0A70B5B41D4Ca8787C55bE3A8431496273c",
       "symbol": "HTT-7980",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x365Dc0A70B5B41D4Ca8787C55bE3A8431496273c.png"
     },
     {
       "chainId": 369,
@@ -4544,35 +4594,40 @@
       "name": "HEX Time Token 8010",
       "address": "0x577F26949989B49dd7b7d3742946ec3B10129641",
       "symbol": "HTT-8010",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x577F26949989B49dd7b7d3742946ec3B10129641.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 8040",
       "address": "0x8E136eC0B72e32Caf5575EECCe5c8FD4D62b9510",
       "symbol": "HTT-8040",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x8E136eC0B72e32Caf5575EECCe5c8FD4D62b9510.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 8070",
       "address": "0x7A3a9913aeE403FeEb3095EDa6A6B771D072Fe18",
       "symbol": "HTT-8070",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x7A3a9913aeE403FeEb3095EDa6A6B771D072Fe18.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 8100",
       "address": "0xD5f43B144648128b7F98b7657cd8A316b4b94082",
       "symbol": "HTT-8100",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0xD5f43B144648128b7F98b7657cd8A316b4b94082.png"
     },
     {
       "chainId": 369,
       "name": "HEX Time Token 8130",
       "address": "0x31b6acdc79b9D6c3A89925948caC89dBDC27dA5a",
       "symbol": "HTT-8130",
-      "decimals": 8
+      "decimals": 8,
+      "logoURI": "https://api.squirrelswap.pro/token-logos/0x31b6acdc79b9D6c3A89925948caC89dBDC27dA5a.png"
     },
     {
       "chainId": 369,
